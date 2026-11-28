@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Akun Siswa — SMK Bina Kusuma Nanga Pinoh</title>
+    <link rel="icon" type="image/png" href="assets/img/logo-smk.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=15.0">
+    <link rel="stylesheet" href="assets/css/animations.css?v=15.0">
+    <link rel="stylesheet" href="assets/css/dashboard.css?v=15.0">
+</head>
+<body>
+
+<div class="login-page-wrapper">
+    <!-- Full-Screen Background Image Gedung SMK Bina Kusuma -->
+    <div class="login-bg-image ken-burns-bg" style="background-image:url('assets/img/gedung-sekolah.jpg');"></div>
+    <div class="login-bg-overlay"></div>
+
+    <!-- Glassmorphism Register Card -->
+    <div class="login-glass-card reveal is-visible" style="max-width:520px;">
+        <div class="login-brand-header" style="margin-bottom:1.25rem;">
+            <a href="index.html" title="Kembali ke Beranda Publik">
+                <img src="assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+            </a>
+            <div style="font-size:0.75rem;font-weight:800;color:#982323;letter-spacing:0.05em;">PENDAFTARAN PORTAL INTERNAL SISWA</div>
+            <h1 style="font-size:1.35rem;color:#2B1111;margin:0.2rem 0;">Daftar Akun Siswa Baru</h1>
+            <p style="font-size:0.82rem;color:#475569;">Buat akun dengan Email &amp; Password untuk mengakses jadwal, pengumuman internal, dan Kartu Pelajar Digital.</p>
+        </div>
+
+        
+        <form method="POST" action="register.html" autocomplete="on">
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-user" style="color:#982323;"></i> Nama Lengkap Siswa <span style="color:#982323;">*</span>
+                </label>
+                <input type="text" name="nama_lengkap" class="form-control" required
+                       placeholder="Contoh: Rina Oktaviani"
+                       value="">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-envelope" style="color:#982323;"></i> Alamat Email Aktif <span style="color:#982323;">*</span>
+                </label>
+                <input type="email" name="email" class="form-control" required
+                       placeholder="Contoh: rina.siswa@gmail.com"
+                       value="">
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;">
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-id-badge" style="color:#982323;"></i> NISN <span style="font-weight:500;color:#64748B;">(Opsional)</span>
+                    </label>
+                    <input type="text" name="nisn" class="form-control"
+                           placeholder="Contoh: 0081234567"
+                           value="">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-layer-group" style="color:#982323;"></i> Kelas
+                    </label>
+                    <select name="tingkat" class="form-control">
+                        <option value="X" selected>Kelas X</option>
+                        <option value="XI" >Kelas XI</option>
+                        <option value="XII" >Kelas XII</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-graduation-cap" style="color:#982323;"></i> Program Keahlian (Jurusan)
+                </label>
+                <select name="id_jurusan" class="form-control" required>
+                                            <option value="1" selected>
+                            Teknik Komputer dan Jaringan (TKJ)
+                        </option>
+                                            <option value="2" >
+                            Asisten Keperawatan (AKP)
+                        </option>
+                                            <option value="3" >
+                            Manajemen Perkantoran (MP)
+                        </option>
+                                            <option value="4" >
+                            Akuntansi (AKL)
+                        </option>
+                                    </select>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;">
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-lock" style="color:#982323;"></i> Password <span style="color:#982323;">*</span>
+                    </label>
+                    <div class="password-input-wrap">
+                        <input type="password" name="password" id="regPassword" class="form-control" required minlength="6"
+                               placeholder="Min. 6 karakter">
+                        <button type="button" class="password-toggle-btn" onclick="togglePasswordVisibility('regPassword', this)"
+                                aria-label="Tampilkan atau sembunyikan password" title="Lihat Password">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-check-double" style="color:#982323;"></i> Ulangi Password <span style="color:#982323;">*</span>
+                    </label>
+                    <div class="password-input-wrap">
+                        <input type="password" name="konfirmasi_password" id="regPasswordConfirm" class="form-control" required minlength="6"
+                               placeholder="Ketik ulang password">
+                        <button type="button" class="password-toggle-btn" onclick="togglePasswordVisibility('regPasswordConfirm', this)"
+                                aria-label="Tampilkan atau sembunyikan konfirmasi password" title="Lihat Password">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;padding:0.82rem;font-size:0.95rem;margin-top:0.25rem;">
+                <i class="fas fa-user-plus"></i> Daftar Akun Siswa Sekarang
+            </button>
+        </form>
+
+        <div style="text-align:center;margin-top:1.25rem;padding-top:1rem;border-top:1px solid #E2E8F0;display:flex;flex-direction:column;gap:0.55rem;">
+            <div style="font-size:0.86rem;color:#334155;">
+                Sudah punya akun siswa?
+                <a href="login.html?role=siswa" style="font-weight:800;color:#982323;text-decoration:underline;">
+                    Login di sini
+                </a>
+            </div>
+            <a href="index.html" style="font-size:0.82rem;font-weight:700;color:#982323;">
+                <i class="fas fa-arrow-left"></i> Kembali ke Halaman Depan Publik (Tanpa Login)
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+function togglePasswordVisibility(inputId, btn) {
+    const input = document.getElementById(inputId);
+    const icon = btn ? btn.querySelector('i') : null;
+    if (!input) return;
+    if (input.type === 'password') {
+        input.type = 'text';
+        if (icon) {
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        }
+        if (btn) btn.title = 'Sembunyikan Password';
+    } else {
+        input.type = 'password';
+        if (icon) {
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+        if (btn) btn.title = 'Lihat Password';
+    }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    const regForm = document.querySelector('form');
+    if (regForm) {
+        regForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const p1 = document.getElementById('regPassword')?.value || '';
+            const p2 = document.getElementById('regPasswordConfirm')?.value || '';
+            if (p1 !== p2) {
+                alert('Konfirmasi password tidak cocok dengan password yang Anda masukkan.');
+                return;
+            }
+            alert('Pendaftaran berhasil (Mode Demo GitHub Pages)! Anda akan diarahkan ke Portal Siswa.');
+            window.location.href = 'siswa/dashboard.html';
+        });
+    }
+});
+</script>
+</body>
+</html>
