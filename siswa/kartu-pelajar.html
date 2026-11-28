@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartu Pelajar Digital & QR Code — SMK Bina Kusuma Nanga Pinoh</title>
+    <link rel="icon" type="image/png" href="../assets/img/logo-smk.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/animations.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/dashboard.css?v=15.0">
+</head>
+<body>
+
+<div class="dashboard-layout">
+    <!-- GLASSY DASHBOARD V24 COLLAPSIBLE LEFT SIDEBAR -->
+<div class="v24-dash-backdrop" id="v24DashBackdrop"></div>
+<aside class="v24-dash-sidebar" id="v24DashSidebar" aria-label="Sidebar Portal Siswa">
+    <div class="nav-drawer-header">
+        <div class="nav-drawer-brand">
+            <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+            <div>
+                <div class="nav-drawer-title">PORTAL SISWA</div>
+                <div class="nav-drawer-sub">SMK Bina Kusuma Nanga Pinoh</div>
+            </div>
+        </div>
+        <button type="button" class="nav-drawer-close" data-v24-dash-toggle aria-label="Tutup Sidebar" title="Sembunyikan Sidebar">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
+        </button>
+    </div>
+
+    <div class="v24-sidebar-search-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" class="v24-sidebar-search-input" id="v24DashSearchInput" placeholder="Cari menu siswa..." autocomplete="off">
+        <span class="v24-search-kbd">/</span>
+    </div>
+
+    <div class="nav-drawer-body">
+        <div class="nav-drawer-section-label">PORTAL SISWA</div>
+        <nav class="nav-drawer-list">
+            <a href="dashboard.html" class="v24-dash-item " style="--stagger-i:0;">
+                <i class="fas fa-home"></i> <span>Beranda Siswa</span>
+            </a>
+            <a href="pengumuman-akademik.html" class="v24-dash-item " style="--stagger-i:1;">
+                <i class="fas fa-bullhorn"></i> <span>Jadwal &amp; Pengumuman</span>
+            </a>
+            <a href="kartu-pelajar.html" class="v24-dash-item active" style="--stagger-i:2;">
+                <i class="fas fa-id-card"></i> <span>Kartu Pelajar &amp; QR Code</span>
+            </a>
+        </nav>
+
+        <div class="nav-drawer-section-label" style="margin-top:0.85rem;">AKSES CEPAT</div>
+        <nav class="nav-drawer-list">
+            <a href="../index.html" class="v24-dash-item" style="--stagger-i:3;">
+                <i class="fas fa-globe"></i> <span>Lihat Website Publik</span>
+            </a>
+            <a href="../index.html" class="v24-dash-item v24-dash-logout" style="--stagger-i:4;">
+                <i class="fas fa-sign-out-alt"></i> <span>Keluar (Logout)</span>
+            </a>
+        </nav>
+    </div>
+</aside>
+
+<!-- TOP FLOATING GLASSY NAVBAR -->
+<header class="dashboard-v10-nav-wrap">
+    <nav class="v10-glass-shell" aria-label="Navigasi Portal Siswa">
+        <div class="v10-bar-row">
+            <div class="v10-left">
+                <button type="button" class="v24-sidebar-toggle-btn" data-v24-dash-toggle aria-label="Buka atau Tutup Sidebar" title="Buka / Tutup Sidebar">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                        <line x1="9" y1="3" x2="9" y2="21"></line>
+                    </svg>
+                </button>
+                <a href="dashboard.html" class="v10-brand-circle" title="Portal Siswa">
+                    <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+                </a>
+                <div class="v10-brand-meta">
+                    <span class="v10-brand-name">PORTAL SISWA</span>
+                    <span class="v10-brand-sub">SMK Bina Kusuma Nanga Pinoh</span>
+                </div>
+            </div>
+
+            <ul class="v10-nav-track">
+                <span class="v10-sliding-pill" aria-hidden="true"></span>
+                <li class="v10-nav-item">
+                    <a href="dashboard.html" class="v10-nav-link ">
+                        <i class="fas fa-home"></i> <span>Beranda</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="pengumuman-akademik.html" class="v10-nav-link ">
+                        <i class="fas fa-bullhorn"></i> <span>Pengumuman</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <button type="button" class="v10-nav-link" data-v10-mega-trigger aria-expanded="false">
+                        <i class="fas fa-th-large"></i> <span>Layanan</span> <i class="fas fa-chevron-down v10-chevron"></i>
+                    </button>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="kartu-pelajar.html" class="v10-nav-link active">
+                        <i class="fas fa-id-card"></i> <span>Kartu Pelajar</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="../index.html" class="v10-nav-link">
+                        <i class="fas fa-globe"></i> <span>Website Publik</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div style="display:flex;align-items:center;gap:0.5rem;">
+                <a href="../index.html" class="v10-cta-pill">
+                    <span>Keluar</span> <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="v10-mega-collapse">
+            <div class="v10-mega-inner">
+                <div class="v10-mega-content">
+                    <div class="v10-mega-header">
+                        <span class="v10-mega-label">INFORMASI AKADEMIK SEKOLAH</span>
+                    </div>
+                    <div class="v10-mega-grid">
+                        <a href="../jurusan.html" class="v10-mega-item" style="--item-idx:0;">
+                            <div class="v10-mega-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">4 Program Keahlian</div>
+                                <div class="v10-mega-item-desc">TKJ, Keperawatan, MP, &amp; Akuntansi</div>
+                            </div>
+                        </a>
+                        <a href="../guru.html" class="v10-mega-item" style="--item-idx:1;">
+                            <div class="v10-mega-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Direktori 18 Guru</div>
+                                <div class="v10-mega-item-desc">Daftar pengajar &amp; mata pelajaran</div>
+                            </div>
+                        </a>
+                        <a href="../fasilitas.html" class="v10-mega-item" style="--item-idx:2;">
+                            <div class="v10-mega-icon"><i class="fas fa-vr-cardboard"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Fasilitas &amp; Lab Virtual</div>
+                                <div class="v10-mega-item-desc">Tur visual ruang praktik &amp; lab</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="dashboard-main">
+        <header class="dashboard-topbar">
+            <div>
+                <h2 style="font-size:1.3rem;color:#2B1111;">Kartu Pelajar Digital & QR Code Profil Sekolah</h2>
+                <div style="font-size:0.82rem;color:#64748B;">Kartu pelajar resmi terintegrasi QR Code menuju portal profil sekolah.</div>
+            </div>
+            <button type="button" onclick="window.print()" class="btn btn-primary">
+                <i class="fas fa-print"></i> Cetak Kartu Pelajar
+            </button>
+        </header>
+
+        <div class="dashboard-content">
+            <div style="max-width:560px;margin:1rem auto;background:#F8FAFC;border:3px solid #E55640;border-radius:22px;overflow:hidden;box-shadow:0 20px 45px rgba(152,35,35,0.18);">
+                <!-- Header Kartu Pelajar -->
+                <div style="background:#982323;color:#FFFFFF;padding:1.15rem 1.5rem;display:flex;align-items:center;gap:0.9rem;border-bottom:4px solid #E2E8F0;">
+                    <img src="../assets/img/logo-smk.png" alt="Logo SMK" style="width:52px;height:52px;background:#FFF3D6;padding:4px;border-radius:12px;">
+                    <div>
+                        <div style="font-size:0.72rem;font-weight:700;color:#FFFFFF;letter-spacing:0.04em;">YAYASAN PENDIDIKAN BINA KUSUMA</div>
+                        <div style="font-family:'Poppins',sans-serif;font-weight:800;font-size:1.15rem;">SMK BINA KUSUMA NANGA PINOH</div>
+                        <div style="font-size:0.74rem;color:#E2E8F0;">Jl. Pendidikan No. 103, Desa Paal, Kab. Melawi • NPSN 30104896</div>
+                    </div>
+                </div>
+
+                <!-- Isi Kartu Pelajar + QR Code -->
+                <div style="padding:1.75rem 1.5rem;display:grid;grid-template-columns:1fr 140px;gap:1.25rem;align-items:center;">
+                    <div>
+                        <span class="major-code-badge" style="background:#982323;color:#FFFFFF;">KARTU IDENTITAS PELAJAR</span>
+                        <h3 style="font-size:1.3rem;color:#2B1111;margin:0.35rem 0;">Andi Pratama (Siswa TKJ)</h3>
+                        <div style="font-size:0.86rem;color:#334155;display:flex;flex-direction:column;gap:0.3rem;margin-top:0.65rem;">
+                            <div><strong>NISN:</strong> 0084512390</div>
+                            <div><strong>Kelas:</strong> XII TKJ 1</div>
+                            <div><strong>Jurusan:</strong> Teknik Komputer dan Jaringan</div>
+                            <div><strong>Email Siswa:</strong> siswa@smkbinakusuma.sch.id</div>
+                            <div><strong>Kepala Sekolah:</strong> Margaretha Priscillia, S.Kom</div>
+                        </div>
+                    </div>
+
+                    <div style="text-align:center;background:#FFFFFF;padding:10px;border-radius:14px;border:2px solid #E2E8F0;">
+                        <svg viewBox="0 0 120 120" width="115" height="115" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="120" height="120" fill="#FFFFFF"/>
+                            <rect x="8" y="8" width="32" height="32" fill="none" stroke="#E55640" stroke-width="6"/>
+                            <rect x="18" y="18" width="12" height="12" fill="#E55640"/>
+                            <rect x="80" y="8" width="32" height="32" fill="none" stroke="#E55640" stroke-width="6"/>
+                            <rect x="90" y="18" width="12" height="12" fill="#E55640"/>
+                            <rect x="8" y="80" width="32" height="32" fill="none" stroke="#E55640" stroke-width="6"/>
+                            <rect x="18" y="90" width="12" height="12" fill="#E55640"/>
+                            <g fill="#2B1111">
+                                <rect x="48" y="12" width="8" height="8"/><rect x="62" y="12" width="8" height="8"/>
+                                <rect x="48" y="48" width="24" height="24" rx="4" fill="#FFF3D6" stroke="#E55640" stroke-width="2"/>
+                                <text x="60" y="63" text-anchor="middle" font-size="9" font-weight="bold" fill="#E55640">SMK</text>
+                                <rect x="84" y="54" width="18" height="8"/><rect x="52" y="86" width="16" height="8"/>
+                                <rect x="82" y="86" width="24" height="8"/><rect x="82" y="100" width="24" height="8"/>
+                            </g>
+                        </svg>
+                        <div style="font-size:0.65rem;font-weight:800;color:#982323;margin-top:4px;">SCAN PROFIL SEKOLAH</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="../assets/js/animations.js?v=15.0"></script>
+</body>
+</html>

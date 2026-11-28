@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Siswa — SMK Bina Kusuma Nanga Pinoh</title>
+    <link rel="icon" type="image/png" href="../assets/img/logo-smk.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/animations.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/dashboard.css?v=15.0">
+</head>
+<body>
+
+<div class="dashboard-layout">
+    <!-- GLASSY DASHBOARD V24 COLLAPSIBLE LEFT SIDEBAR -->
+<div class="v24-dash-backdrop" id="v24DashBackdrop"></div>
+<aside class="v24-dash-sidebar" id="v24DashSidebar" aria-label="Sidebar Portal Siswa">
+    <div class="nav-drawer-header">
+        <div class="nav-drawer-brand">
+            <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+            <div>
+                <div class="nav-drawer-title">PORTAL SISWA</div>
+                <div class="nav-drawer-sub">SMK Bina Kusuma Nanga Pinoh</div>
+            </div>
+        </div>
+        <button type="button" class="nav-drawer-close" data-v24-dash-toggle aria-label="Tutup Sidebar" title="Sembunyikan Sidebar">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
+        </button>
+    </div>
+
+    <div class="v24-sidebar-search-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" class="v24-sidebar-search-input" id="v24DashSearchInput" placeholder="Cari menu siswa..." autocomplete="off">
+        <span class="v24-search-kbd">/</span>
+    </div>
+
+    <div class="nav-drawer-body">
+        <div class="nav-drawer-section-label">PORTAL SISWA</div>
+        <nav class="nav-drawer-list">
+            <a href="dashboard.html" class="v24-dash-item active" style="--stagger-i:0;">
+                <i class="fas fa-home"></i> <span>Beranda Siswa</span>
+            </a>
+            <a href="pengumuman-akademik.html" class="v24-dash-item " style="--stagger-i:1;">
+                <i class="fas fa-bullhorn"></i> <span>Jadwal &amp; Pengumuman</span>
+            </a>
+            <a href="kartu-pelajar.html" class="v24-dash-item " style="--stagger-i:2;">
+                <i class="fas fa-id-card"></i> <span>Kartu Pelajar &amp; QR Code</span>
+            </a>
+        </nav>
+
+        <div class="nav-drawer-section-label" style="margin-top:0.85rem;">AKSES CEPAT</div>
+        <nav class="nav-drawer-list">
+            <a href="../index.html" class="v24-dash-item" style="--stagger-i:3;">
+                <i class="fas fa-globe"></i> <span>Lihat Website Publik</span>
+            </a>
+            <a href="../index.html" class="v24-dash-item v24-dash-logout" style="--stagger-i:4;">
+                <i class="fas fa-sign-out-alt"></i> <span>Keluar (Logout)</span>
+            </a>
+        </nav>
+    </div>
+</aside>
+
+<!-- TOP FLOATING GLASSY NAVBAR -->
+<header class="dashboard-v10-nav-wrap">
+    <nav class="v10-glass-shell" aria-label="Navigasi Portal Siswa">
+        <div class="v10-bar-row">
+            <div class="v10-left">
+                <button type="button" class="v24-sidebar-toggle-btn" data-v24-dash-toggle aria-label="Buka atau Tutup Sidebar" title="Buka / Tutup Sidebar">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                        <line x1="9" y1="3" x2="9" y2="21"></line>
+                    </svg>
+                </button>
+                <a href="dashboard.html" class="v10-brand-circle" title="Portal Siswa">
+                    <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+                </a>
+                <div class="v10-brand-meta">
+                    <span class="v10-brand-name">PORTAL SISWA</span>
+                    <span class="v10-brand-sub">SMK Bina Kusuma Nanga Pinoh</span>
+                </div>
+            </div>
+
+            <ul class="v10-nav-track">
+                <span class="v10-sliding-pill" aria-hidden="true"></span>
+                <li class="v10-nav-item">
+                    <a href="dashboard.html" class="v10-nav-link active">
+                        <i class="fas fa-home"></i> <span>Beranda</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="pengumuman-akademik.html" class="v10-nav-link ">
+                        <i class="fas fa-bullhorn"></i> <span>Pengumuman</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <button type="button" class="v10-nav-link" data-v10-mega-trigger aria-expanded="false">
+                        <i class="fas fa-th-large"></i> <span>Layanan</span> <i class="fas fa-chevron-down v10-chevron"></i>
+                    </button>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="kartu-pelajar.html" class="v10-nav-link ">
+                        <i class="fas fa-id-card"></i> <span>Kartu Pelajar</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="../index.html" class="v10-nav-link">
+                        <i class="fas fa-globe"></i> <span>Website Publik</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div style="display:flex;align-items:center;gap:0.5rem;">
+                <a href="../index.html" class="v10-cta-pill">
+                    <span>Keluar</span> <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="v10-mega-collapse">
+            <div class="v10-mega-inner">
+                <div class="v10-mega-content">
+                    <div class="v10-mega-header">
+                        <span class="v10-mega-label">INFORMASI AKADEMIK SEKOLAH</span>
+                    </div>
+                    <div class="v10-mega-grid">
+                        <a href="../jurusan.html" class="v10-mega-item" style="--item-idx:0;">
+                            <div class="v10-mega-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">4 Program Keahlian</div>
+                                <div class="v10-mega-item-desc">TKJ, Keperawatan, MP, &amp; Akuntansi</div>
+                            </div>
+                        </a>
+                        <a href="../guru.html" class="v10-mega-item" style="--item-idx:1;">
+                            <div class="v10-mega-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Direktori 18 Guru</div>
+                                <div class="v10-mega-item-desc">Daftar pengajar &amp; mata pelajaran</div>
+                            </div>
+                        </a>
+                        <a href="../fasilitas.html" class="v10-mega-item" style="--item-idx:2;">
+                            <div class="v10-mega-icon"><i class="fas fa-vr-cardboard"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Fasilitas &amp; Lab Virtual</div>
+                                <div class="v10-mega-item-desc">Tur visual ruang praktik &amp; lab</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+        <header class="dashboard-topbar">
+            <div>
+                <h2 style="font-size:1.3rem;color:#2B1111;">Selamat Datang, Andi Pratama (Siswa TKJ)!</h2>
+                <div style="font-size:0.82rem;color:#64748B;">
+                    NISN: <strong>0084512390</strong> &nbsp;•&nbsp;
+                    Kelas: <strong>XII TKJ 1</strong> &nbsp;•&nbsp;
+                    Jurusan: <strong>Teknik Komputer dan Jaringan</strong>
+                </div>
+            </div>
+        </header>
+
+        <div class="dashboard-content">
+            <div class="stat-cards-grid">
+                <div class="stat-box">
+                    <div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#64748B;">PROGRAM KEAHLIAN</div>
+                        <div style="font-size:1.1rem;font-weight:800;color:#982323;">TKJ</div>
+                    </div>
+                    <div class="stat-box-icon"><i class="fas fa-laptop-code"></i></div>
+                </div>
+                <div class="stat-box">
+                    <div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#64748B;">KOORDINATOR JURUSAN</div>
+                        <div style="font-size:0.95rem;font-weight:800;color:#982323;">Fransiska Erni, S.Pd</div>
+                    </div>
+                    <div class="stat-box-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                </div>
+                <div class="stat-box">
+                    <div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#64748B;">PENGUMUMAN AKTIF</div>
+                        <div style="font-size:1.4rem;font-weight:800;color:#982323;">4</div>
+                    </div>
+                    <div class="stat-box-icon"><i class="fas fa-bell"></i></div>
+                </div>
+                <div class="stat-box">
+                    <div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#64748B;">STATUS AKADEMIK</div>
+                        <div style="font-size:1.05rem;font-weight:800;color:#166534;">Siswa Aktif</div>
+                    </div>
+                    <div class="stat-box-icon"><i class="fas fa-check-circle"></i></div>
+                </div>
+            </div>
+
+            <div class="panel-card">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem;">
+                    <h3 style="font-size:1.15rem;color:#2B1111;">
+                        <i class="fas fa-bullhorn" style="color:#982323;"></i> Pengumuman Akademik & Edaran Internal Siswa
+                    </h3>
+                    <a href="pengumuman-akademik.html" class="btn btn-primary" style="padding:0.45rem 0.9rem;font-size:0.8rem;">
+                        Lihat Semua Lampiran
+                    </a>
+                </div>
+
+                <div style="display:flex;flex-direction:column;gap:1rem;">
+                                            <div class="announcement-card" style="padding:1.2rem;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+                                <div style="display:flex;gap:0.5rem;align-items:center;">
+                                                                        <span class="major-code-badge" style="margin:0;">Jadwal Ujian</span>
+                                </div>
+                                <span style="font-size:0.78rem;color:#982323;font-weight:700;">
+                                    Batas Tayang: 7 Desember 2026                                </span>
+                            </div>
+                            <h4 style="font-size:1.05rem;color:#2B1111;">Jadwal Pelaksanaan Ujian Akhir Semester (UAS) Ganjil TA 2026/2027</h4>
+                            <p style="font-size:0.88rem;color:#334155;">Diberitahukan kepada seluruh siswa-siswi kelas X, XI, dan XII SMK Bina Kusuma Nanga Pinoh serta Bapak/Ibu Orang Tua/Wali Murid bahwa Ujian Akhir Semester (UAS) Ganjil akan dilaksanakan sesuai kalender akademik sekolah. Unduh lampiran jadwal lengkap pada tombol di bawah ini.</p>
+                                                            <div>
+                                    <a href="../uploads/pengumuman/jadwal-uas-smk-binakusuma.pdf" download class="btn btn-crimson" style="padding:0.4rem 0.85rem;font-size:0.78rem;">
+                                        <i class="fas fa-file-pdf"></i> Unduh Dokumen Lampiran
+                                    </a>
+                                </div>
+                                                    </div>
+                                            <div class="announcement-card" style="padding:1.2rem;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+                                <div style="display:flex;gap:0.5rem;align-items:center;">
+                                                                        <span class="major-code-badge" style="margin:0;">Pembagian Rapor</span>
+                                </div>
+                                <span style="font-size:0.78rem;color:#982323;font-weight:700;">
+                                    Batas Tayang: 19 Desember 2026                                </span>
+                            </div>
+                            <h4 style="font-size:1.05rem;color:#2B1111;">Pemberitahuan Pembagian Rapor Semester &amp; Libur Akademik Sekolah</h4>
+                            <p style="font-size:0.88rem;color:#334155;">Informasi resmi bagi seluruh Orang Tua/Wali Murid SMK Bina Kusuma Nanga Pinoh (baik di Nanga Pinoh maupun di Serawai, Ambalau, dan Kalteng). Surat edaran resmi pembagian rapor dapat diunduh langsung melalui portal website ini.</p>
+                                                            <div>
+                                    <a href="../uploads/pengumuman/edaran-pembagian-rapor.pdf" download class="btn btn-crimson" style="padding:0.4rem 0.85rem;font-size:0.78rem;">
+                                        <i class="fas fa-file-pdf"></i> Unduh Dokumen Lampiran
+                                    </a>
+                                </div>
+                                                    </div>
+                                            <div class="announcement-card" style="padding:1.2rem;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+                                <div style="display:flex;gap:0.5rem;align-items:center;">
+                                                                        <span class="major-code-badge" style="margin:0;">Kalender Akademik</span>
+                                </div>
+                                <span style="font-size:0.78rem;color:#982323;font-weight:700;">
+                                    Batas Tayang: 19 Desember 2026                                </span>
+                            </div>
+                            <h4 style="font-size:1.05rem;color:#2B1111;">Kalender Akademik &amp; Jadwal Praktik Laboratorium Semester Berjalan</h4>
+                            <p style="font-size:0.88rem;color:#334155;">Rincian kalender akademik SMK Bina Kusuma Nanga Pinoh yang disusun oleh Waka Kurikulum (Ibu Afifah Kurnia Sandhy, S.Pd) mencakup jadwal efektif belajar dan penggunaan laboratorium.</p>
+                                                            <div>
+                                    <a href="../uploads/pengumuman/kalender-akademik-2026-2027.pdf" download class="btn btn-crimson" style="padding:0.4rem 0.85rem;font-size:0.78rem;">
+                                        <i class="fas fa-file-pdf"></i> Unduh Dokumen Lampiran
+                                    </a>
+                                </div>
+                                                    </div>
+                                            <div class="announcement-card" style="padding:1.2rem;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+                                <div style="display:flex;gap:0.5rem;align-items:center;">
+                                                                            <span class="ticker-badge">INTERNAL SISWA</span>
+                                                                        <span class="major-code-badge" style="margin:0;">Jadwal Ujian</span>
+                                </div>
+                                <span style="font-size:0.78rem;color:#982323;font-weight:700;">
+                                    Batas Tayang: 19 Desember 2026                                </span>
+                            </div>
+                            <h4 style="font-size:1.05rem;color:#2B1111;">[Internal Siswa] Panduan Pengumpulan Laporan Praktik &amp; Tata Tertib Ujian Laboratorium</h4>
+                            <p style="font-size:0.88rem;color:#334155;">Khusus bagi siswa aktif SMK Bina Kusuma: Harap mengumpulkan jurnal praktik laboratorium kepada Ketua Jurusan masing-masing paling lambat 3 hari sebelum ujian dimulai.</p>
+                                                            <div>
+                                    <a href="../uploads/pengumuman/panduan-ujian-praktik-siswa.pdf" download class="btn btn-crimson" style="padding:0.4rem 0.85rem;font-size:0.78rem;">
+                                        <i class="fas fa-file-pdf"></i> Unduh Dokumen Lampiran
+                                    </a>
+                                </div>
+                                                    </div>
+                                    </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="../assets/js/animations.js?v=15.0"></script>
+</body>
+</html>

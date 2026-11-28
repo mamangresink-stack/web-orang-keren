@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Beranda &amp; Tampilan — Admin SMK Bina Kusuma</title>
+    <link rel="icon" type="image/png" href="../assets/img/logo-smk.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/animations.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/dashboard.css?v=15.0">
+    <style>
+        .preview-box {
+            border-radius: 14px;
+            overflow: hidden;
+            border: 2.5px solid #E2E8F0;
+            background: #F8FAFC;
+            margin-bottom: 0.9rem;
+            position: relative;
+        }
+        .preview-box img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+        }
+        .preview-kepsek-wrap {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            background: #F8FAFC;
+            border: 2px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 1.15rem;
+            margin-bottom: 1rem;
+        }
+        .preview-kepsek-img {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top center;
+            border: 3px solid #E55640;
+            background: #FFFFFF;
+            flex-shrink: 0;
+        }
+        .bg-style-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.7rem;
+            margin-bottom: 1rem;
+        }
+        .bg-style-radio {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.7rem 0.85rem;
+            border-radius: 10px;
+            border: 1.5px solid #CBD5E1;
+            background: #FFFFFF;
+            cursor: pointer;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #2B1111;
+        }
+        .bg-style-radio input {
+            accent-color: #982323;
+        }
+        .swatch-dot {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            border: 1.5px solid #CBD5E1;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+<div class="dashboard-layout">
+    <!-- GLASSY DASHBOARD V24 COLLAPSIBLE LEFT SIDEBAR -->
+<div class="v24-dash-backdrop" id="v24DashBackdrop"></div>
+<aside class="v24-dash-sidebar" id="v24DashSidebar" aria-label="Sidebar Admin Utama">
+    <div class="nav-drawer-header">
+        <div class="nav-drawer-brand">
+            <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+            <div>
+                <div class="nav-drawer-title">ADMIN UTAMA</div>
+                <div class="nav-drawer-sub">SMK Bina Kusuma Nanga Pinoh</div>
+            </div>
+        </div>
+        <button type="button" class="nav-drawer-close" data-v24-dash-toggle aria-label="Tutup Sidebar" title="Sembunyikan Sidebar">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
+        </button>
+    </div>
+
+    <div class="v24-sidebar-search-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" class="v24-sidebar-search-input" id="v24DashSearchInput" placeholder="Cari modul admin..." autocomplete="off">
+        <span class="v24-search-kbd">/</span>
+    </div>
+
+    <div class="nav-drawer-body">
+        <div class="nav-drawer-section-label">DASHBOARD</div>
+        <nav class="nav-drawer-list">
+            <a href="dashboard.html" class="v24-dash-item " style="--stagger-i:0;">
+                <i class="fas fa-chart-pie"></i> <span>Statistik &amp; Insight</span>
+            </a>
+            <a href="kelola-beranda.html" class="v24-dash-item active" style="--stagger-i:1;">
+                <i class="fas fa-home"></i> <span>Edit Beranda &amp; Foto</span>
+            </a>
+            <a href="kelola-profil.html" class="v24-dash-item " style="--stagger-i:2;">
+                <i class="fas fa-school"></i> <span>Profil &amp; 4 Jurusan</span>
+            </a>
+            <a href="kelola-guru.html" class="v24-dash-item " style="--stagger-i:3;">
+                <i class="fas fa-chalkboard-teacher"></i> <span>Data Guru (Tanpa NIP)</span>
+            </a>
+            <a href="kelola-pengumuman.html" class="v24-dash-item " style="--stagger-i:4;">
+                <i class="fas fa-bullhorn"></i> <span>Pengumuman Berjadwal</span>
+            </a>
+            <a href="kelola-berita.html" class="v24-dash-item " style="--stagger-i:5;">
+                <i class="fas fa-newspaper"></i> <span>Berita Kegiatan</span>
+            </a>
+            <a href="kelola-fasilitas.html" class="v24-dash-item " style="--stagger-i:6;">
+                <i class="fas fa-vr-cardboard"></i> <span>Fasilitas &amp; Lab Virtual</span>
+            </a>
+            <a href="kelola-prestasi.html" class="v24-dash-item " style="--stagger-i:7;">
+                <i class="fas fa-trophy"></i> <span>Etalase Piala Prestasi</span>
+            </a>
+            <a href="kelola-galeri.html" class="v24-dash-item " style="--stagger-i:8;">
+                <i class="fas fa-images"></i> <span>Galeri (Maks 5 Foto)</span>
+            </a>
+        </nav>
+
+        <div class="nav-drawer-section-label" style="margin-top:0.85rem;">AKSES CEPAT</div>
+        <nav class="nav-drawer-list">
+            <a href="../index.html" class="v24-dash-item" style="--stagger-i:9;">
+                <i class="fas fa-globe"></i> <span>Lihat Website Publik</span>
+            </a>
+            <a href="../index.html" class="v24-dash-item v24-dash-logout" style="--stagger-i:10;">
+                <i class="fas fa-sign-out-alt"></i> <span>Keluar (Logout)</span>
+            </a>
+        </nav>
+    </div>
+</aside>
+
+<!-- TOP FLOATING GLASSY NAVBAR -->
+<header class="dashboard-v10-nav-wrap">
+    <nav class="v10-glass-shell" aria-label="Navigasi Dashboard Admin">
+        <div class="v10-bar-row">
+            <div class="v10-left">
+                <!-- Tombol Panel Sidebar Kiri Atas (Gaya Glassy Dashboard V24) -->
+                <button type="button" class="v24-sidebar-toggle-btn" data-v24-dash-toggle aria-label="Buka atau Tutup Sidebar" title="Buka / Tutup Sidebar">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                        <line x1="9" y1="3" x2="9" y2="21"></line>
+                    </svg>
+                </button>
+                <a href="dashboard.html" class="v10-brand-circle" title="Dashboard Admin Utama">
+                    <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+                </a>
+                <div class="v10-brand-meta">
+                    <span class="v10-brand-name">ADMIN UTAMA</span>
+                    <span class="v10-brand-sub">SMK Bina Kusuma Nanga Pinoh</span>
+                </div>
+            </div>
+
+            <ul class="v10-nav-track">
+                <span class="v10-sliding-pill" aria-hidden="true"></span>
+                <li class="v10-nav-item">
+                    <a href="dashboard.html" class="v10-nav-link ">
+                        <i class="fas fa-chart-pie"></i> <span>Statistik</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <button type="button"
+                            class="v10-nav-link "
+                            data-v10-mega-trigger
+                            aria-expanded="false">
+                        <i class="fas fa-th-large"></i> <span>Kelola Konten</span> <i class="fas fa-chevron-down v10-chevron"></i>
+                    </button>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="kelola-pengumuman.html" class="v10-nav-link ">
+                        <i class="fas fa-bullhorn"></i> <span>Pengumuman</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="kelola-beranda.html" class="v10-nav-link active">
+                        <i class="fas fa-sliders-h"></i> <span>Beranda</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="../index.html" class="v10-nav-link">
+                        <i class="fas fa-globe"></i> <span>Website Publik</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div style="display:flex;align-items:center;gap:0.5rem;">
+                <a href="../index.html" class="v10-cta-pill">
+                    <span>Keluar</span> <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Expandable 3-Column Frosted Glass Mega-Panel (Hanya Modul Konten Tanpa Duplikat) -->
+        <div class="v10-mega-collapse">
+            <div class="v10-mega-inner">
+                <div class="v10-mega-content">
+                    <div class="v10-mega-header">
+                        <span class="v10-mega-label">MODUL KELOLA KONTEN SEKOLAH</span>
+                    </div>
+                    <div class="v10-mega-grid">
+                        <a href="kelola-profil.html" class="v10-mega-item " style="--item-idx:0;">
+                            <div class="v10-mega-icon"><i class="fas fa-school"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Profil &amp; 4 Jurusan</div>
+                                <div class="v10-mega-item-desc">Sejarah, Visi-Misi, &amp; kontak resmi</div>
+                            </div>
+                        </a>
+                        <a href="kelola-guru.html" class="v10-mega-item " style="--item-idx:1;">
+                            <div class="v10-mega-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Data Guru &amp; Tendik</div>
+                                <div class="v10-mega-item-desc">Kelola 18 pendidik tanpa NIP</div>
+                            </div>
+                        </a>
+                        <a href="kelola-berita.html" class="v10-mega-item " style="--item-idx:2;">
+                            <div class="v10-mega-icon"><i class="fas fa-newspaper"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Berita Kegiatan</div>
+                                <div class="v10-mega-item-desc">Publikasi artikel rutin sekolah</div>
+                            </div>
+                        </a>
+                        <a href="kelola-fasilitas.html" class="v10-mega-item " style="--item-idx:3;">
+                            <div class="v10-mega-icon"><i class="fas fa-vr-cardboard"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Fasilitas &amp; Virtual Tour</div>
+                                <div class="v10-mega-item-desc">Lab Keperawatan, TKJ, &amp; sarana</div>
+                            </div>
+                        </a>
+                        <a href="kelola-prestasi.html" class="v10-mega-item " style="--item-idx:4;">
+                            <div class="v10-mega-icon"><i class="fas fa-trophy"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Etalase Piala Prestasi</div>
+                                <div class="v10-mega-item-desc">Dokumentasi juara siswa &amp; sekolah</div>
+                            </div>
+                        </a>
+                        <a href="kelola-galeri.html" class="v10-mega-item " style="--item-idx:5;">
+                            <div class="v10-mega-icon"><i class="fas fa-images"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Galeri &amp; Video Medsos</div>
+                                <div class="v10-mega-item-desc">Album maks. 5 foto &amp; link IG/TikTok</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="dashboard-main">
+        <header class="dashboard-topbar">
+            <div>
+                <h2 style="font-size:1.3rem;color:#2B1111;">Edit Beranda, Latar Belakang &amp; Foto Kepala Sekolah</h2>
+                <div style="font-size:0.82rem;color:#64748B;">
+                    Ubah foto tampilan utama beranda, latar belakang halaman depan/login, dan foto profil Kepala Sekolah dengan pratinjau langsung.
+                </div>
+            </div>
+        </header>
+
+        <div class="dashboard-content">
+                        
+            <form method="POST" action="kelola-beranda.html" enctype="multipart/form-data">
+                <input type="hidden" name="action" value="simpan_beranda">
+
+                <div class="grid-2">
+                    <!-- KARTU 1: FOTO TAMPILAN UTAMA BERANDA -->
+                    <div class="panel-card">
+                        <span class="major-code-badge" style="margin-bottom:0.5rem;">1. FOTO UTAMA BERANDA</span>
+                        <h3 style="font-size:1.1rem;color:#2B1111;margin-bottom:0.35rem;">Foto Tampilan di Beranda (Hero)</h3>
+                        <p style="font-size:0.82rem;color:#64748B;margin-bottom:1rem;">
+                            Foto besar yang tampil di sebelah kanan halaman Beranda utama (`index.html`).
+                        </p>
+
+                        <div class="preview-box">
+                            <img src="../assets/img/gedung-sekolah.jpg" alt="Preview Foto Beranda" id="previewFotoBeranda">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom:0;">
+                            <label class="form-label"><i class="fas fa-image" style="color:#982323;"></i> Ganti Foto Tampilan Beranda (JPG/PNG/WEBP)</label>
+                            <input type="file" name="foto_beranda" accept=".jpg,.jpeg,.png,.webp" class="form-control"
+                                   onchange="previewSelectedImage(this, 'previewFotoBeranda')">
+                        </div>
+                    </div>
+
+                    <!-- KARTU 2: LATAR BELAKANG BERANDA & LOGIN -->
+                    <div class="panel-card">
+                        <span class="major-code-badge" style="background:#FFF3D6;color:#982323;margin-bottom:0.5rem;">2. LATAR BELAKANG (BACKGROUND)</span>
+                        <h3 style="font-size:1.1rem;color:#2B1111;margin-bottom:0.35rem;">Edit Latar Belakang Beranda &amp; Halaman Login</h3>
+                        <p style="font-size:0.82rem;color:#64748B;margin-bottom:1rem;">
+                            Atur gaya latar belakang Hero Beranda serta foto latar belakang gedung sekolah (juga dipakai di halaman Login &amp; Daftar).
+                        </p>
+
+                        <div class="preview-box">
+                            <img src="../assets/img/gedung-sekolah.jpg" alt="Preview Latar Belakang" id="previewFotoLatar">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label"><i class="fas fa-palette" style="color:#982323;"></i> Mode Latar Belakang Hero Beranda:</label>
+                            <div class="bg-style-options">
+                                <label class="bg-style-radio">
+                                    <input type="radio" name="warna_latar_beranda" value="soft_yellow" checked>
+                                    <span class="swatch-dot" style="background:#FFFFFF;border-color:#982323;"></span>
+                                    <span>Putih &amp; Navy Clean (Default)</span>
+                                </label>
+                                <label class="bg-style-radio">
+                                    <input type="radio" name="warna_latar_beranda" value="foto_gedung" >
+                                    <span class="swatch-dot" style="background:#982323;"></span>
+                                    <span>Pakai Foto Latar</span>
+                                </label>
+                                <label class="bg-style-radio">
+                                    <input type="radio" name="warna_latar_beranda" value="putih_bersih" >
+                                    <span class="swatch-dot" style="background:#FFFFFF;"></span>
+                                    <span>Putih Bersih</span>
+                                </label>
+                                <label class="bg-style-radio">
+                                    <input type="radio" name="warna_latar_beranda" value="tosca_lembut" >
+                                    <span class="swatch-dot" style="background:#FFF3D6;"></span>
+                                    <span>Navy Ice Soft</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom:0;">
+                            <label class="form-label"><i class="fas fa-mountain" style="color:#982323;"></i> Unggah Foto Latar Belakang Baru (JPG/PNG/WEBP)</label>
+                            <input type="file" name="foto_latar_belakang" accept=".jpg,.jpeg,.png,.webp" class="form-control"
+                                   onchange="previewSelectedImage(this, 'previewFotoLatar')">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KARTU 3: FOTO PROFIL KEPALA SEKOLAH & TEKS BERANDA -->
+                <div class="panel-card">
+                    <span class="major-code-badge" style="margin-bottom:0.5rem;">3. PROFIL PICTURE KEPALA SEKOLAH &amp; TEKS SAMBUTAN</span>
+                    <h3 style="font-size:1.1rem;color:#2B1111;margin-bottom:1rem;">Foto Profil Kepala Sekolah &amp; Ringkasan Beranda</h3>
+
+                    <div class="grid-2" style="align-items:start;">
+                        <div>
+                            <div class="preview-kepsek-wrap">
+                                <img src="../uploads/guru/portrait_2.jpg" alt="Foto Profil Kepala Sekolah" class="preview-kepsek-img" id="previewFotoKepsek">
+                                <div>
+                                    <div style="font-size:0.74rem;font-weight:800;color:#982323;">FOTO PROFIL KEPALA SEKOLAH SAAT INI</div>
+                                    <div style="font-size:1.05rem;font-weight:800;color:#2B1111;margin:0.15rem 0;">Margaretha Priscillia, S.Kom</div>
+                                    <div style="font-size:0.78rem;color:#64748B;">Otomatis tampil di kartu Beranda, Bagan Struktur Organisasi, &amp; Direktori Guru.</div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label"><i class="fas fa-user-circle" style="color:#982323;"></i> Unggah Foto Profil Kepala Sekolah Baru</label>
+                                <input type="file" name="foto_kepala_sekolah" accept=".jpg,.jpeg,.png,.webp" class="form-control"
+                                       onchange="previewSelectedImage(this, 'previewFotoKepsek')">
+                            </div>
+
+                            <div class="form-group" style="margin-bottom:0;">
+                                <label class="form-label">Nama &amp; Gelar Kepala Sekolah</label>
+                                <input type="text" name="kepala_sekolah" class="form-control" value="Margaretha Priscillia, S.Kom" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="form-group">
+                                <label class="form-label">Slogan Resmi Sekolah</label>
+                                <input type="text" name="slogan" class="form-control" value="Mendidik dengan Hati, Membangun Prestasi. Mari Bergabung bersama kami" required>
+                            </div>
+
+                            <div class="form-group" style="margin-bottom:0;">
+                                <label class="form-label">Teks Pengantar Singkat di Halaman Beranda</label>
+                                <textarea name="deskripsi_beranda" rows="5" class="form-control" required>Pusat informasi akademik, pengumuman resmi, dan pengenalan 4 Program Keahlian Unggulan bagi siswa, orang tua/wali murid (dari Nanga Pinoh, Serawai, Ambalau, hingga Kalimantan Tengah), dan masyarakat luas tanpa perlu login.</textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:1.5rem;padding-top:1.15rem;border-top:1.5px solid #FFF3D6;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+                        <button type="submit" class="btn btn-crimson" style="padding:0.75rem 1.5rem;">
+                            <i class="fas fa-save"></i> Simpan Semua Perubahan Beranda
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Tombol Reset Terpisah -->
+            <div class="panel-card" style="background:#F8FAFC;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+                <div style="font-size:0.86rem;color:#334155;">
+                    <strong style="color:#2B1111;"><i class="fas fa-undo"></i> Kembalikan ke Foto Bawaan:</strong>
+                    Klik tombol di samping jika ingin mengembalikan foto beranda, latar belakang, dan foto Kepala Sekolah ke gambar awal.
+                </div>
+                <form method="POST" action="kelola-beranda.html" onsubmit="return confirm('Kembalikan foto beranda, latar belakang, dan foto Kepala Sekolah ke bawaan?');">
+                    <input type="hidden" name="action" value="reset_default">
+                    <button type="submit" class="btn btn-outline" style="font-size:0.82rem;">
+                        <i class="fas fa-history"></i> Reset ke Bawaan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script>
+function previewSelectedImage(input, previewId) {
+    const imgEl = document.getElementById(previewId);
+    if (!imgEl || !input.files || !input.files[0]) return;
+    const reader = new FileReader();
+    reader.onload = function(e) {
+        imgEl.src = e.target.result;
+    };
+    reader.readAsDataURL(input.files[0]);
+}
+</script>
+<script src="../assets/js/animations.js?v=15.0"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('form').forEach(function(form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mode Pratinjau Statis (GitHub Pages): Perubahan data ke database hanya aktif pada versi server PHP & MySQL (XAMPP / Hosting PHP).');
+        });
+    });
+});
+</script>
+</body>
+</html>

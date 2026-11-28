@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin Utama — SMK Bina Kusuma Nanga Pinoh</title>
+    <link rel="icon" type="image/png" href="../assets/img/logo-smk.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/animations.css?v=15.0">
+    <link rel="stylesheet" href="../assets/css/dashboard.css?v=15.0">
+</head>
+<body>
+
+<div class="dashboard-layout" id="dashboardLayout">
+    <!-- GLASSY DASHBOARD V24 COLLAPSIBLE LEFT SIDEBAR -->
+<div class="v24-dash-backdrop" id="v24DashBackdrop"></div>
+<aside class="v24-dash-sidebar" id="v24DashSidebar" aria-label="Sidebar Admin Utama">
+    <div class="nav-drawer-header">
+        <div class="nav-drawer-brand">
+            <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+            <div>
+                <div class="nav-drawer-title">ADMIN UTAMA</div>
+                <div class="nav-drawer-sub">SMK Bina Kusuma Nanga Pinoh</div>
+            </div>
+        </div>
+        <button type="button" class="nav-drawer-close" data-v24-dash-toggle aria-label="Tutup Sidebar" title="Sembunyikan Sidebar">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
+        </button>
+    </div>
+
+    <div class="v24-sidebar-search-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" class="v24-sidebar-search-input" id="v24DashSearchInput" placeholder="Cari modul admin..." autocomplete="off">
+        <span class="v24-search-kbd">/</span>
+    </div>
+
+    <div class="nav-drawer-body">
+        <div class="nav-drawer-section-label">DASHBOARD</div>
+        <nav class="nav-drawer-list">
+            <a href="dashboard.html" class="v24-dash-item active" style="--stagger-i:0;">
+                <i class="fas fa-chart-pie"></i> <span>Statistik &amp; Insight</span>
+            </a>
+            <a href="kelola-beranda.html" class="v24-dash-item " style="--stagger-i:1;">
+                <i class="fas fa-home"></i> <span>Edit Beranda &amp; Foto</span>
+            </a>
+            <a href="kelola-profil.html" class="v24-dash-item " style="--stagger-i:2;">
+                <i class="fas fa-school"></i> <span>Profil &amp; 4 Jurusan</span>
+            </a>
+            <a href="kelola-guru.html" class="v24-dash-item " style="--stagger-i:3;">
+                <i class="fas fa-chalkboard-teacher"></i> <span>Data Guru (Tanpa NIP)</span>
+            </a>
+            <a href="kelola-pengumuman.html" class="v24-dash-item " style="--stagger-i:4;">
+                <i class="fas fa-bullhorn"></i> <span>Pengumuman Berjadwal</span>
+            </a>
+            <a href="kelola-berita.html" class="v24-dash-item " style="--stagger-i:5;">
+                <i class="fas fa-newspaper"></i> <span>Berita Kegiatan</span>
+            </a>
+            <a href="kelola-fasilitas.html" class="v24-dash-item " style="--stagger-i:6;">
+                <i class="fas fa-vr-cardboard"></i> <span>Fasilitas &amp; Lab Virtual</span>
+            </a>
+            <a href="kelola-prestasi.html" class="v24-dash-item " style="--stagger-i:7;">
+                <i class="fas fa-trophy"></i> <span>Etalase Piala Prestasi</span>
+            </a>
+            <a href="kelola-galeri.html" class="v24-dash-item " style="--stagger-i:8;">
+                <i class="fas fa-images"></i> <span>Galeri (Maks 5 Foto)</span>
+            </a>
+        </nav>
+
+        <div class="nav-drawer-section-label" style="margin-top:0.85rem;">AKSES CEPAT</div>
+        <nav class="nav-drawer-list">
+            <a href="../index.html" class="v24-dash-item" style="--stagger-i:9;">
+                <i class="fas fa-globe"></i> <span>Lihat Website Publik</span>
+            </a>
+            <a href="../index.html" class="v24-dash-item v24-dash-logout" style="--stagger-i:10;">
+                <i class="fas fa-sign-out-alt"></i> <span>Keluar (Logout)</span>
+            </a>
+        </nav>
+    </div>
+</aside>
+
+<!-- TOP FLOATING GLASSY NAVBAR -->
+<header class="dashboard-v10-nav-wrap">
+    <nav class="v10-glass-shell" aria-label="Navigasi Dashboard Admin">
+        <div class="v10-bar-row">
+            <div class="v10-left">
+                <!-- Tombol Panel Sidebar Kiri Atas (Gaya Glassy Dashboard V24) -->
+                <button type="button" class="v24-sidebar-toggle-btn" data-v24-dash-toggle aria-label="Buka atau Tutup Sidebar" title="Buka / Tutup Sidebar">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                        <line x1="9" y1="3" x2="9" y2="21"></line>
+                    </svg>
+                </button>
+                <a href="dashboard.html" class="v10-brand-circle" title="Dashboard Admin Utama">
+                    <img src="../assets/img/logo-smk.png" alt="Logo SMK Bina Kusuma">
+                </a>
+                <div class="v10-brand-meta">
+                    <span class="v10-brand-name">ADMIN UTAMA</span>
+                    <span class="v10-brand-sub">SMK Bina Kusuma Nanga Pinoh</span>
+                </div>
+            </div>
+
+            <ul class="v10-nav-track">
+                <span class="v10-sliding-pill" aria-hidden="true"></span>
+                <li class="v10-nav-item">
+                    <a href="dashboard.html" class="v10-nav-link active">
+                        <i class="fas fa-chart-pie"></i> <span>Statistik</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <button type="button"
+                            class="v10-nav-link "
+                            data-v10-mega-trigger
+                            aria-expanded="false">
+                        <i class="fas fa-th-large"></i> <span>Kelola Konten</span> <i class="fas fa-chevron-down v10-chevron"></i>
+                    </button>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="kelola-pengumuman.html" class="v10-nav-link ">
+                        <i class="fas fa-bullhorn"></i> <span>Pengumuman</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="kelola-beranda.html" class="v10-nav-link ">
+                        <i class="fas fa-sliders-h"></i> <span>Beranda</span>
+                    </a>
+                </li>
+                <li class="v10-nav-item">
+                    <a href="../index.html" class="v10-nav-link">
+                        <i class="fas fa-globe"></i> <span>Website Publik</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div style="display:flex;align-items:center;gap:0.5rem;">
+                <a href="../index.html" class="v10-cta-pill">
+                    <span>Keluar</span> <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Expandable 3-Column Frosted Glass Mega-Panel (Hanya Modul Konten Tanpa Duplikat) -->
+        <div class="v10-mega-collapse">
+            <div class="v10-mega-inner">
+                <div class="v10-mega-content">
+                    <div class="v10-mega-header">
+                        <span class="v10-mega-label">MODUL KELOLA KONTEN SEKOLAH</span>
+                    </div>
+                    <div class="v10-mega-grid">
+                        <a href="kelola-profil.html" class="v10-mega-item " style="--item-idx:0;">
+                            <div class="v10-mega-icon"><i class="fas fa-school"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Profil &amp; 4 Jurusan</div>
+                                <div class="v10-mega-item-desc">Sejarah, Visi-Misi, &amp; kontak resmi</div>
+                            </div>
+                        </a>
+                        <a href="kelola-guru.html" class="v10-mega-item " style="--item-idx:1;">
+                            <div class="v10-mega-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Data Guru &amp; Tendik</div>
+                                <div class="v10-mega-item-desc">Kelola 18 pendidik tanpa NIP</div>
+                            </div>
+                        </a>
+                        <a href="kelola-berita.html" class="v10-mega-item " style="--item-idx:2;">
+                            <div class="v10-mega-icon"><i class="fas fa-newspaper"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Berita Kegiatan</div>
+                                <div class="v10-mega-item-desc">Publikasi artikel rutin sekolah</div>
+                            </div>
+                        </a>
+                        <a href="kelola-fasilitas.html" class="v10-mega-item " style="--item-idx:3;">
+                            <div class="v10-mega-icon"><i class="fas fa-vr-cardboard"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Fasilitas &amp; Virtual Tour</div>
+                                <div class="v10-mega-item-desc">Lab Keperawatan, TKJ, &amp; sarana</div>
+                            </div>
+                        </a>
+                        <a href="kelola-prestasi.html" class="v10-mega-item " style="--item-idx:4;">
+                            <div class="v10-mega-icon"><i class="fas fa-trophy"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Etalase Piala Prestasi</div>
+                                <div class="v10-mega-item-desc">Dokumentasi juara siswa &amp; sekolah</div>
+                            </div>
+                        </a>
+                        <a href="kelola-galeri.html" class="v10-mega-item " style="--item-idx:5;">
+                            <div class="v10-mega-icon"><i class="fas fa-images"></i></div>
+                            <div>
+                                <div class="v10-mega-item-title">Galeri &amp; Video Medsos</div>
+                                <div class="v10-mega-item-desc">Album maks. 5 foto &amp; link IG/TikTok</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="dashboard-main">
+        <header class="dashboard-topbar">
+            <div>
+                <h2 style="font-size:1.35rem;color:#2B1111;">Selamat Datang, Margaretha Priscillia, S.Kom</h2>
+                <div style="font-size:0.82rem;color:#7C5A55;">
+                    Panel Kendali Admin Utama &amp; Insight Jangkauan Promosi Sekolah
+                </div>
+            </div>
+        </header>
+
+        <div class="dashboard-content">
+            <!-- ROW 1: GLASSY CORAL HERO BANNER + CIRCULAR RING (68%/88%) & AGENDA CARD (MIRIP VIDEO 00:01) -->
+            <div class="glassy-hero-row">
+                <!-- Left: Coral Tinted Glass Hero Card -->
+                <div class="glassy-coral-banner">
+                    <div class="coral-banner-left">
+                        <span class="coral-status-pill">
+                            <span class="pulse-dot"></span> SISTEM INFORMASI AKTIF • NPSN 30104896                        </span>
+                        <h3 class="coral-banner-title">
+                            Jangkauan informasi sekolah meningkat pesat bulan ini
+                        </h3>
+                        <div class="coral-mini-metrics">
+                            <div class="coral-mini-item">
+                                <div class="coral-mini-num" data-counter="4">4</div>
+                                <div class="coral-mini-label">Jurusan Unggulan</div>
+                            </div>
+                            <div class="coral-mini-divider"></div>
+                            <div class="coral-mini-item">
+                                <div class="coral-mini-num" data-counter="4">4</div>
+                                <div class="coral-mini-label">Pengumuman Aktif</div>
+                            </div>
+                            <div class="coral-mini-divider"></div>
+                            <div class="coral-mini-item">
+                                <div class="coral-mini-num" data-counter="94" data-suffix="%">94%</div>
+                                <div class="coral-mini-label">Akses via HP</div>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:0.65rem;flex-wrap:wrap;margin-top:1.1rem;">
+                            <a href="kelola-profil.html" class="coral-action-btn primary">
+                                Kelola Profil &amp; Jurusan <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="kelola-guru.html" class="coral-action-btn secondary">
+                                Direktori 18 Guru
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right inside Coral Card: Animated SVG Circular Ring Gauge -->
+                    <div class="coral-ring-wrap">
+                        <svg class="circular-gauge-svg" viewBox="0 0 120 120">
+                            <circle class="gauge-bg-circle" cx="60" cy="60" r="48"></circle>
+                            <circle class="gauge-fg-circle" cx="60" cy="60" r="48" data-ring-percent="88"></circle>
+                        </svg>
+                        <div class="gauge-center-text">
+                            <span class="gauge-num" data-counter="88" data-suffix="%">88%</span>
+                            <span class="gauge-sub">Jangkauan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Glassy Agenda & Quick Schedule Card (Mirip Kartu "09 Monday" di Video) -->
+                <div class="panel-card glassy-agenda-card" style="margin-bottom:0;">
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.85rem;">
+                        <div>
+                            <div style="font-size:2rem;font-weight:800;color:#E55640;line-height:1;">28</div>
+                            <div style="font-size:0.82rem;font-weight:700;color:#2B1111;">28 November 2026</div>
+                        </div>
+                        <span class="major-code-badge" style="margin:0;">AGENDA AKTIF</span>
+                    </div>
+                    <div class="agenda-timeline-list">
+                        <a href="kelola-pengumuman.html" class="agenda-timeline-item">
+                            <span class="agenda-dot coral"></span>
+                            <div>
+                                <div style="font-size:0.83rem;font-weight:800;color:#2B1111;">Jadwal UAS &amp; Pembagian Rapor</div>
+                                <div style="font-size:0.74rem;color:#7C5A55;">Tayang Otomatis + Lampiran PDF</div>
+                            </div>
+                        </a>
+                        <a href="kelola-galeri.html" class="agenda-timeline-item">
+                            <span class="agenda-dot orange"></span>
+                            <div>
+                                <div style="font-size:0.83rem;font-weight:800;color:#2B1111;">Dokumentasi Galeri Kegiatan</div>
+                                <div style="font-size:0.74rem;color:#7C5A55;">Validasi Maks. 5 Foto / Kegiatan</div>
+                            </div>
+                        </a>
+                        <a href="kelola-beranda.html" class="agenda-timeline-item">
+                            <span class="agenda-dot yellow"></span>
+                            <div>
+                                <div style="font-size:0.83rem;font-weight:800;color:#2B1111;">Kustomisasi Foto &amp; Latar Beranda</div>
+                                <div style="font-size:0.74rem;color:#7C5A55;">Sinkron Profil Kepala Sekolah</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ROW 2: 4 KARTU RINGKASAN + ANIMATED SPARKLINE WAVES (MIRIP KARTU 128, 49, $42,500, 99.96% DI VIDEO) -->
+            <div class="stat-cards-grid">
+                <div class="stat-box">
+                    <div style="width:100%;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+                            <div class="stat-box-icon"><i class="fas fa-chart-line"></i></div>
+                            <span class="stat-trend-pill up"><i class="fas fa-arrow-trend-up"></i> +24%</span>
+                        </div>
+                        <div style="font-size:1.85rem;font-weight:800;color:#2B1111;" data-counter="1215">1.215</div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#7C5A55;">Total Kunjungan</div>
+                        <svg class="sparkline-svg" viewBox="0 0 140 32">
+                            <path class="sparkline-path" d="M2,26 C22,24 32,12 52,16 C72,20 86,6 108,10 C122,12 130,4 138,4" stroke="#E55640"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="stat-box">
+                    <div style="width:100%;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+                            <div class="stat-box-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <span class="stat-trend-pill neutral">Tanpa NIP</span>
+                        </div>
+                        <div style="font-size:1.85rem;font-weight:800;color:#2B1111;" data-counter="18">18</div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#7C5A55;">Dewan Guru &amp; Tendik</div>
+                        <svg class="sparkline-svg" viewBox="0 0 140 32">
+                            <path class="sparkline-path" d="M2,24 C28,18 44,22 68,12 C92,4 112,14 138,6" stroke="#EC802D"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 3rd Card: Tinted Coral Glass Card (Mirip Kartu $42,500 di Video) -->
+                <div class="stat-box">
+                    <div style="width:100%;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+                            <div class="stat-box-icon"><i class="fas fa-bullhorn"></i></div>
+                            <span class="stat-trend-pill coral-light"><i class="fas fa-bolt"></i> Live</span>
+                        </div>
+                        <div style="font-size:1.85rem;font-weight:800;color:#FFFFFF;" data-counter="4">4</div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#FFFFFF;opacity:0.9;">Pengumuman Berjadwal</div>
+                        <svg class="sparkline-svg" viewBox="0 0 140 32">
+                            <path class="sparkline-path" d="M2,26 C24,14 48,22 72,10 C96,2 116,12 138,4" stroke="#FFFFFF"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="stat-box">
+                    <div style="width:100%;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+                            <div class="stat-box-icon"><i class="fas fa-newspaper"></i></div>
+                            <span class="stat-trend-pill up"><i class="fas fa-check"></i> Rutin</span>
+                        </div>
+                        <div style="font-size:1.85rem;font-weight:800;color:#2B1111;" data-counter="4">4</div>
+                        <div style="font-size:0.76rem;font-weight:700;color:#7C5A55;">Artikel Berita Kegiatan</div>
+                        <svg class="sparkline-svg" viewBox="0 0 140 32">
+                            <path class="sparkline-path" d="M2,22 C30,26 52,8 78,14 C104,20 118,6 138,8" stroke="#982323"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ROW 3: INTERACTIVE FILTERABLE BARS & ANIMATED DONUT CHART (MIRIP VIDEO 00:03-00:04) -->
+            <div class="grid-2">
+                <!-- Panel 1: Statistik Peminatan Jurusan dengan Filter Interaktif -->
+                <div class="panel-card">
+                    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.1rem;">
+                        <div>
+                            <span class="major-code-badge" style="margin:0;">EVALUASI PROMOSI SEKOLAH</span>
+                            <h3 style="font-size:1.15rem;color:#2B1111;margin-top:0.25rem;">Peminatan 4 Program Keahlian</h3>
+                        </div>
+                        <!-- Interactive Period/Channel Filter Pills -->
+                        <div class="glass-filter-pills">
+                            <button type="button" class="glass-pill-btn active" data-stat-mode="all">Semua</button>
+                            <button type="button" class="glass-pill-btn" data-stat-mode="mobile">Via HP</button>
+                            <button type="button" class="glass-pill-btn" data-stat-mode="luar">Luar Daerah</button>
+                        </div>
+                    </div>
+                    <p style="font-size:0.83rem;color:#7C5A55;margin-bottom:1.25rem;">
+                        Klik tab filter di kanan atas untuk melihat simulasi animasi perbandingan peminatan jurusan berdasarkan saluran akses:
+                    </p>
+
+                    <div style="display:flex;flex-direction:column;gap:1.15rem;" id="jurusanBarsContainer">
+                                                                                <div class="interactive-bar-row"
+                                 data-views-all="185"
+                                 data-views-mobile="155"
+                                 data-views-luar="115"
+                                 data-persen="32.2">
+                                <div style="display:flex;justify-content:space-between;font-size:0.86rem;font-weight:700;margin-bottom:0.4rem;">
+                                    <span style="color:#2B1111;">Asisten Keperawatan (AKP)</span>
+                                    <span class="bar-value-label" style="color:#982323;">
+                                        185 kunjungan (32.2%)
+                                    </span>
+                                </div>
+                                <div class="animated-bar-track">
+                                    <div class="animated-bar-fill"
+                                         data-target-width="32.2%"
+                                         style="width:0%;background:#982323;"></div>
+                                </div>
+                            </div>
+                                                                                <div class="interactive-bar-row"
+                                 data-views-all="148"
+                                 data-views-mobile="124"
+                                 data-views-luar="92"
+                                 data-persen="25.8">
+                                <div style="display:flex;justify-content:space-between;font-size:0.86rem;font-weight:700;margin-bottom:0.4rem;">
+                                    <span style="color:#2B1111;">Teknik Komputer dan Jaringan (TKJ)</span>
+                                    <span class="bar-value-label" style="color:#E55640;">
+                                        148 kunjungan (25.8%)
+                                    </span>
+                                </div>
+                                <div class="animated-bar-track">
+                                    <div class="animated-bar-fill"
+                                         data-target-width="25.8%"
+                                         style="width:0%;background:#E55640;"></div>
+                                </div>
+                            </div>
+                                                                                <div class="interactive-bar-row"
+                                 data-views-all="129"
+                                 data-views-mobile="108"
+                                 data-views-luar="80"
+                                 data-persen="22.5">
+                                <div style="display:flex;justify-content:space-between;font-size:0.86rem;font-weight:700;margin-bottom:0.4rem;">
+                                    <span style="color:#2B1111;">Akuntansi (AKL)</span>
+                                    <span class="bar-value-label" style="color:#EC802D;">
+                                        129 kunjungan (22.5%)
+                                    </span>
+                                </div>
+                                <div class="animated-bar-track">
+                                    <div class="animated-bar-fill"
+                                         data-target-width="22.5%"
+                                         style="width:0%;background:#EC802D;"></div>
+                                </div>
+                            </div>
+                                                                                <div class="interactive-bar-row"
+                                 data-views-all="112"
+                                 data-views-mobile="94"
+                                 data-views-luar="69"
+                                 data-persen="19.5">
+                                <div style="display:flex;justify-content:space-between;font-size:0.86rem;font-weight:700;margin-bottom:0.4rem;">
+                                    <span style="color:#2B1111;">Manajemen Perkantoran (MP)</span>
+                                    <span class="bar-value-label" style="color:#982323;">
+                                        112 kunjungan (19.5%)
+                                    </span>
+                                </div>
+                                <div class="animated-bar-track">
+                                    <div class="animated-bar-fill"
+                                         data-target-width="19.5%"
+                                         style="width:0%;background:#FCAE35;"></div>
+                                </div>
+                            </div>
+                                            </div>
+                </div>
+
+                <!-- Panel 2: Animated SVG Donut Chart Sebaran Wilayah (Mirip "Revenue by channel" di Video 00:04) -->
+                <div class="panel-card">
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                        <div>
+                            <span class="major-code-badge" style="background:#FFF3D6;color:#982323;margin:0;">JANGKAUAN WILAYAH &amp; PERANGKAT</span>
+                            <h3 style="font-size:1.15rem;color:#2B1111;margin-top:0.25rem;">Sebaran Pengunjung Website</h3>
+                        </div>
+                        <i class="fas fa-chart-pie" style="font-size:1.4rem;color:#E55640;"></i>
+                    </div>
+
+                    <div class="donut-chart-layout">
+                        <!-- Animated SVG Donut Chart -->
+                        <div class="donut-svg-wrap">
+                            <svg class="donut-svg" viewBox="0 0 160 160">
+                                <circle cx="80" cy="80" r="56" fill="none" stroke="rgba(152,35,35,0.08)" stroke-width="20"></circle>
+                                                                    <circle class="donut-segment"
+                                            cx="80" cy="80" r="56"
+                                            fill="none"
+                                            stroke="#982323"
+                                            stroke-width="20"
+                                            stroke-dasharray="0 351.86"
+                                            data-dasharray="160.45 191.41"
+                                            stroke-dashoffset="-0"
+                                            data-label="Nanga Pinoh (Kab. Melawi)"
+                                            data-hits="554 hits (45.6%)">
+                                    </circle>
+                                                                    <circle class="donut-segment"
+                                            cx="80" cy="80" r="56"
+                                            fill="none"
+                                            stroke="#E55640"
+                                            stroke-width="20"
+                                            stroke-dasharray="0 351.86"
+                                            data-dasharray="93.59 258.26"
+                                            stroke-dashoffset="-160.45"
+                                            data-label="Wilayah Kalimantan Tengah (Kalteng)"
+                                            data-hits="323 hits (26.6%)">
+                                    </circle>
+                                                                    <circle class="donut-segment"
+                                            cx="80" cy="80" r="56"
+                                            fill="none"
+                                            stroke="#EC802D"
+                                            stroke-width="20"
+                                            stroke-dasharray="0 351.86"
+                                            data-dasharray="53.48 298.38"
+                                            stroke-dashoffset="-254.04"
+                                            data-label="Kec. Serawai &amp; Ambalau"
+                                            data-hits="185 hits (15.2%)">
+                                    </circle>
+                                                                    <circle class="donut-segment"
+                                            cx="80" cy="80" r="56"
+                                            fill="none"
+                                            stroke="#FCAE35"
+                                            stroke-width="20"
+                                            stroke-dasharray="0 351.86"
+                                            data-dasharray="32.37 319.49"
+                                            stroke-dashoffset="-307.52"
+                                            data-label="Kec. Ella Hilir &amp; Menukung"
+                                            data-hits="112 hits (9.2%)">
+                                    </circle>
+                                                                    <circle class="donut-segment"
+                                            cx="80" cy="80" r="56"
+                                            fill="none"
+                                            stroke="#7A1A1A"
+                                            stroke-width="20"
+                                            stroke-dasharray="0 351.86"
+                                            data-dasharray="11.96 339.9"
+                                            stroke-dashoffset="-339.9"
+                                            data-label="Nanga Pinoh &amp; Sekitarnya"
+                                            data-hits="41 hits (3.4%)">
+                                    </circle>
+                                                            </svg>
+                            <div class="donut-center-info" id="donutCenterInfo">
+                                <div class="donut-center-num" data-counter="1215">1.215</div>
+                                <div class="donut-center-label">Total Hits</div>
+                            </div>
+                        </div>
+
+                        <!-- Legend List -->
+                        <div class="donut-legend-list">
+                                                                                            <div class="donut-legend-item" data-highlight-idx="0">
+                                    <span class="donut-legend-dot" style="background:#982323;"></span>
+                                    <div style="flex:1;font-size:0.8rem;font-weight:700;color:#2B1111;">Nanga Pinoh (Kab. Melawi)</div>
+                                    <div style="font-size:0.78rem;font-weight:800;color:#982323;">45.6%</div>
+                                </div>
+                                                                                            <div class="donut-legend-item" data-highlight-idx="1">
+                                    <span class="donut-legend-dot" style="background:#E55640;"></span>
+                                    <div style="flex:1;font-size:0.8rem;font-weight:700;color:#2B1111;">Wilayah Kalimantan Tengah (Kalteng)</div>
+                                    <div style="font-size:0.78rem;font-weight:800;color:#982323;">26.6%</div>
+                                </div>
+                                                                                            <div class="donut-legend-item" data-highlight-idx="2">
+                                    <span class="donut-legend-dot" style="background:#EC802D;"></span>
+                                    <div style="flex:1;font-size:0.8rem;font-weight:700;color:#2B1111;">Kec. Serawai &amp; Ambalau</div>
+                                    <div style="font-size:0.78rem;font-weight:800;color:#982323;">15.2%</div>
+                                </div>
+                                                                                            <div class="donut-legend-item" data-highlight-idx="3">
+                                    <span class="donut-legend-dot" style="background:#FCAE35;"></span>
+                                    <div style="flex:1;font-size:0.8rem;font-weight:700;color:#2B1111;">Kec. Ella Hilir &amp; Menukung</div>
+                                    <div style="font-size:0.78rem;font-weight:800;color:#982323;">9.2%</div>
+                                </div>
+                                                                                            <div class="donut-legend-item" data-highlight-idx="4">
+                                    <span class="donut-legend-dot" style="background:#7A1A1A;"></span>
+                                    <div style="flex:1;font-size:0.8rem;font-weight:700;color:#2B1111;">Nanga Pinoh &amp; Sekitarnya</div>
+                                    <div style="font-size:0.78rem;font-weight:800;color:#982323;">3.4%</div>
+                                </div>
+                                                    </div>
+                    </div>
+
+                    <div style="background:rgba(255,255,255,0.55);border:1px solid rgba(255,255,255,0.85);border-radius:14px;padding:0.75rem;margin-top:1.1rem;display:flex;justify-content:space-around;text-align:center;">
+                                                    <div>
+                                <div style="font-size:0.71rem;font-weight:800;color:#7C5A55;">PERANGKAT HP</div>
+                                <div style="font-size:1.08rem;font-weight:800;color:#982323;">
+                                    <i class="fas fa-mobile-alt" style="color:#E55640;"></i>
+                                    <span data-counter="1088">1088</span> Akses
+                                </div>
+                            </div>
+                                                    <div>
+                                <div style="font-size:0.71rem;font-weight:800;color:#7C5A55;">PERANGKAT LAPTOP</div>
+                                <div style="font-size:1.08rem;font-weight:800;color:#982323;">
+                                    <i class="fas fa-laptop" style="color:#E55640;"></i>
+                                    <span data-counter="127">127</span> Akses
+                                </div>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="../assets/js/animations.js?v=15.0"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('form').forEach(function(form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mode Pratinjau Statis (GitHub Pages): Perubahan data ke database hanya aktif pada versi server PHP & MySQL (XAMPP / Hosting PHP).');
+        });
+    });
+});
+</script>
+</body>
+</html>
